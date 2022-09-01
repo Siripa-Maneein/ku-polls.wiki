@@ -10,8 +10,12 @@ The goal of this iteration is to create a web app the administrator can add or m
 4. A Poll has a start date & is visible only on and after this date.
 5. Administrator can add or modify poll questions and choices using admin interface (no custom interface yet).
 
+## Milestone
+* Application displays a list of active polls and allows voting on each poll.
+* Application shows total "votes" for each choice in a poll. Results are persistent across restart.
 
-## Evaluation Criteria
+
+## Acceptance Criteria
 1. When running the application, it displays the page showing current poll questions.
 2. Visitors can select a question  they want, and vote for it. Their vote correctly added up with the previous count.
 3. After submitting their votes, the number of votes for each choices appeared.
