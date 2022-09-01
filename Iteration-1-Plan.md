@@ -26,4 +26,6 @@ The goal of this iteration is to create a web app the administrator can add or m
 8. All code is worked in the ```iteration1``` branch and merged into ```master```
 
 ## Retrospective Summary
-Iteration 1
+- Iteration 1
+
+  To be added
