@@ -1,4 +1,4 @@
-1. Visitor can see a list of poll questions
+1. Visitor can see a list of poll questions.
 2. Visitor can select a poll and submit vote for a choice. His vote is added to the total.
 3. Visitor can see total votes for each choice in a poll.
 4. A Poll has a start date and is visible only on and after this date.
