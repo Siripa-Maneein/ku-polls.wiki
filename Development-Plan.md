@@ -54,7 +54,7 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 - Github as source code repository, issue tracking, and automatic testing.
 - Github Wiki for project documents.
 - Github Project for backlog, tasks, and work management.
-- Pydev IDE (Eclipse) for coding.
+- Python IDE (PyCharm) for coding.
 - *Add your own technology & tools. You should update this during the project if you add/change your tools.*
 
 ## Open Issues
