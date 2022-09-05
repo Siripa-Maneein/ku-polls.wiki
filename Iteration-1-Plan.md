@@ -23,9 +23,17 @@ The goal of this iteration is to create a web app the administrator can add or m
 5. All links navigate to correct places.
 6. Text is well formatted, and use some CSS-styling.
 7. The application has two interesting questions.
-8. All code is worked in the ```iteration1``` branch and merged into ```master```
+8. All code is worked in the ```iteration1``` branch and merged into ```main```
 
 ## Retrospective Summary
 - Iteration 1
+>What want right : \
+>In this iteration, I think all requirements have reached the acceptance criteria.
+>
+>What went wrong : \
+>I almost forgot to push the work after finishing each part.
+>
+>What can be improved : \
+>Next time, I will not forget to push the work after finishing each part.
 
-  To be added
+  
