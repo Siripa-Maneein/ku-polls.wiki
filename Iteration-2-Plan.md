@@ -35,11 +35,11 @@ The goal of this iteration is to add an end date to a question, improve page lay
 
 ## Retrospective Summary
 * Iteration 2
->What went right:
+>What went right: \
 >I divided the work into small tasks and add them to the project board. When I can think of a new one, I also added them right away, so I didn't forget to do them. In this iteration, I work for a small part at a time, and I found that it is more effective than doing the bigger part at one time.
 >
->What went wrong:
+>What went wrong: \
 >The time spent for some tasks is longer than what I expected.
 >
->What can be improved:
+>What can be improved: \
 >Try estimating time more accurately.
