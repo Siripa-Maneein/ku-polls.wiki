@@ -10,8 +10,8 @@ The goal of this iteration is to add the login and logout system to our applicat
 
 ## Milestone
 
-Users can login and logout.
-Logged-in users can vote, but allowed only 1 vote per poll. User can change his/her vote on a poll.
+* Users can login and logout.
+* Logged-in users can vote, but allowed only 1 vote per poll. User can change his/her vote on a poll.
 
 ## Acceptance Criteria
 1. Voter must login before he can vote.
