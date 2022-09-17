@@ -14,10 +14,9 @@ The goal of this iteration is to add an end date to a question, improve page lay
 
 
 ## Milestone
-* Application allows voting only within the published date and end date.
-* Application provides a convenient navigation from page to page.
-* Application's layout is improved.
-* Application's sensitive data is externalized.
+* Ending date of a poll is enforced.
+* User can easily return to polls list from any page. Does not need to use browser "Back" button.
+* If a URL of unpublished poll is entered, user is redirected to polls list page.
 
 
 ## Acceptance Criteria
