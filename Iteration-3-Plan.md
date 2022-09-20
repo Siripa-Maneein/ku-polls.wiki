@@ -18,7 +18,7 @@ The goal of this iteration is to add the login and logout system to our applicat
 2. Anyone can view results of each question without voting.
 3. Voter can change his voted choice and voting results will be correctly updated.
 4. The code passes all unit tests.
-5. All code is worked in '''iteration3''' branch and merged into '''main'''.
+5. All code is worked in ```iteration3``` branch and merged into ```main```.
 
 
 ## Retrospective Summary
