@@ -22,3 +22,13 @@ The goal of this iteration is to add the login and logout system to our applicat
 
 
 ## Retrospective Summary
+* Iteration 3
+>What went right: \
+>I regularly did the work and I can finish it on time. I can fix my later found problems from merged iteration3 branch and merge into main successfully.
+>
+>What went wrong: \
+>Before merging a pull request, I didn't check my code carefully, so problems occurred and I have to merge again.
+>
+>What can be improved: \
+>I should carefully check my work before merging.
+
